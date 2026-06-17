@@ -1,0 +1,2 @@
+spring.application.name=tp14-csrf-cors
+server.port=8080
